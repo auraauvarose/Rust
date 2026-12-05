@@ -53,4 +53,68 @@ fn shadowing() {
 fn explicit() { // explicit menyebutkan type data sepesifik
     let age: i32 = 20;
     println!("{}", age);
+    
+}
+
+#[test] // data type number
+fn number() { 
+    let a: i32 = 10;
+    println!("{}", a);
+    
+    let b: f64 = 10.5; // type data float
+    println!("{}", b);
+}
+
+#[test] // konversi type data number
+fn number_konversion() { 
+    let a: i8 = 10;
+    println!("{}", a);
+    
+    let b: i16 = a as i16; // konversi type data dari i8 ke i16
+    println!("{}", b);
+
+    let c: i32 = a as i32;
+    println!("{}", c);
+}
+
+#[test] // operator numerik
+fn numeric_operator() { // pembagian, perkalian, penjumlahan, pengurangan
+    let a = 10;
+    let b = 10;
+    let c = a * b;
+    println!("{}", c);
+}
+
+#[test] // kode : augmented assignments
+fn augmented_assignments() { 
+    let mut a = 10;
+    a *= 10;
+    println!("{}", a);
+    a -= 5;
+    println!("{}", a);
+}
+
+#[test] // kode boolean 
+fn boolean() { 
+    let a = true;
+    let b: bool = false;
+    println!("{} and {}", a, b);
+}
+
+#[test] // comparison operators
+fn comparison() { 
+    let result: bool = 10 > 20; // false karena 10 tidak lebih besar dari 20
+    println!("{}", result);
+}
+
+#[test] // comparison operators
+fn boolean_operator() { 
+    let absen = 70;
+    let nilai_akhir = 800;
+
+    let lulus = absen >= 75;
+    let lulus_nilai_akhir = nilai_akhir >= 75;
+
+    let lulus_final = lulus && lulus_nilai_akhir; // operator AND
+    println!("lulus final: {}", lulus_final); 
 }
