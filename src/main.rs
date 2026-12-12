@@ -1,3 +1,5 @@
+use std::os::unix::net::UnixDatagram;
+
 fn main() {
     println!("Hello, world!");
     println!("Hello, aura!");
@@ -109,7 +111,7 @@ fn comparison() {
 
 #[test] // comparison operators
 fn boolean_operator() { 
-    let absen = 70;
+    let absen = 75;
     let nilai_akhir = 800;
 
     let lulus = absen >= 75;
@@ -118,3 +120,23 @@ fn boolean_operator() {
     let lulus_final = lulus && lulus_nilai_akhir; // operator AND
     println!("lulus final: {}", lulus_final); 
 }
+
+#[test] // data type char
+fn char_type() {
+    let char1: char = 'a';
+    let char2: char = 'b';
+    println!("char1: {}, char2: {}", char1, char2);
+} 
+
+#[test] // tuple
+fn tuple_type() {
+    let data: (i32, f64, bool) = (10, 10.5, true);
+    println!("{:?}", data);
+
+    // cara mengambil data dari tuple
+    let a = data.0;
+    let b = data.1;
+    let c = data.2;
+    println!("a: {}, b: {}, c: {}", a, b, c);
+}
+
